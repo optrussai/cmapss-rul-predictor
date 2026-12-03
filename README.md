@@ -61,4 +61,4 @@ A. Saxena, K. Goebel, D. Simon and N. Eklund, "Damage Propagation Modeling for A
 
 ## About Optruss
 
-Optruss is an AI-native asset intelligence platform built in Riyadh. It combines CMMS, a digital twin, preventive maintenance and predictive AI for mining, energy, logistics and manufacturing. **Free forever for 1 site and 5 users** at [optruss.com](https://optruss.com).
+Optruss is an AI-native asset intelligence platform built in Riyadh. It combines CMMS, a digital twin, preventive maintenance and predictive AI for mining, energy, logistics and manufacturing. Learn more at [optruss.com](https://optruss.com).
